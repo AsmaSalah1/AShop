@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\AShop.API.props" />
+</Project>

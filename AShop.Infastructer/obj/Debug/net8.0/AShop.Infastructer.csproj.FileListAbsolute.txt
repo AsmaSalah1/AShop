@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\bin\Debug\net8.0\AShop.Infastructer.deps.json
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\bin\Debug\net8.0\AShop.Infastructer.runtimeconfig.json
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\bin\Debug\net8.0\AShop.Infastructer.dll
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\bin\Debug\net8.0\AShop.Infastructer.pdb
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\bin\Debug\net8.0\AShop.Core.dll
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\bin\Debug\net8.0\AShop.Core.pdb
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.Infastructer.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.Infastructer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.Infastructer.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.Infastructer.AssemblyInfo.cs
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.Infastructer.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.In.FA66572B.Up2Date
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.Infastructer.dll
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\refint\AShop.Infastructer.dll
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.Infastructer.pdb
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\AShop.Infastructer.genruntimeconfig.cache
+C:\Users\user\Desktop\My work\asp\asp11\AShop.API\AShop.Infastructer\obj\Debug\net8.0\ref\AShop.Infastructer.dll

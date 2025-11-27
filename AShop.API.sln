@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AShop.API", "AShop.API\AShop.API.csproj", "{E4CEA163-BDE2-45D2-B1D2-2A7FA750B77F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AShop.Core", "AShop.Core\AShop.Core.csproj", "{6F724F03-0AC1-4B7D-9BA5-C236D34C5B00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AShop.Infastructer", "AShop.Infastructer\AShop.Infastructer.csproj", "{98E9622B-17E1-4252-934E-C87DA77A2567}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E4CEA163-BDE2-45D2-B1D2-2A7FA750B77F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4CEA163-BDE2-45D2-B1D2-2A7FA750B77F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4CEA163-BDE2-45D2-B1D2-2A7FA750B77F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4CEA163-BDE2-45D2-B1D2-2A7FA750B77F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F724F03-0AC1-4B7D-9BA5-C236D34C5B00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F724F03-0AC1-4B7D-9BA5-C236D34C5B00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F724F03-0AC1-4B7D-9BA5-C236D34C5B00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F724F03-0AC1-4B7D-9BA5-C236D34C5B00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98E9622B-17E1-4252-934E-C87DA77A2567}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98E9622B-17E1-4252-934E-C87DA77A2567}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98E9622B-17E1-4252-934E-C87DA77A2567}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98E9622B-17E1-4252-934E-C87DA77A2567}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

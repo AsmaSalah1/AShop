@@ -1,0 +1,192 @@
+[
+  {
+    "ContainingType": "AShop.API.Controllers.BrandsController",
+    "Method": "Create",
+    "RelativePath": "Brands/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AShop.Core.Dtos.Brand.BrandRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.BrandsController",
+    "Method": "delete",
+    "RelativePath": "Brands/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.BrandsController",
+    "Method": "getAll",
+    "RelativePath": "Brands/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.BrandsController",
+    "Method": "getOne",
+    "RelativePath": "Brands/getOne/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.BrandsController",
+    "Method": "toggleState",
+    "RelativePath": "Brands/toggleState/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.BrandsController",
+    "Method": "update",
+    "RelativePath": "Brands/Update/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "AShop.Core.Dtos.Brand.BrandRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.CategoriessController",
+    "Method": "Create",
+    "RelativePath": "Categoriess/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AShop.Core.Dtos.Category.AddCategory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.CategoriessController",
+    "Method": "delete",
+    "RelativePath": "Categoriess/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.CategoriessController",
+    "Method": "getAll",
+    "RelativePath": "Categoriess/getAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.CategoriessController",
+    "Method": "getOne",
+    "RelativePath": "Categoriess/getOne/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.CategoriessController",
+    "Method": "toggleState",
+    "RelativePath": "Categoriess/toggleState/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AShop.API.Controllers.CategoriessController",
+    "Method": "update",
+    "RelativePath": "Categoriess/Update/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "AShop.Core.Dtos.Category.UpdateCategory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
